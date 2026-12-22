@@ -1,4 +1,4 @@
-![Pravel Cache: a cache for values and whole answers](assets/banner.png)
+![Pravel Cache: a cache for values and whole answers](https://raw.githubusercontent.com/praveldev/cache/main/assets/banner.png)
 
 # Pravel Cache
 
@@ -6,12 +6,12 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](Cargo.toml)
 
-> **Status: in development and not ready for production.** `pravel-cache` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. It is not on crates.io, and its API may change before 1.0.
+> **Status: in development and not ready for production.** `pravel-cache` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. Its API may change before 1.0.
 
 `pravel-cache` is the counterpart of `@nestjs/cache-manager`: a `Cache` for values and a `CacheInterceptor` for the answers of `GET` routes. Every Rust block on this page is a doctest.
 
 ```toml
-pravel-cache = { git = "https://github.com/praveldev/cache" }
+pravel-cache = "0.1.0"
 ```
 
 Three things differ from NestJS in ways that matter for security:

@@ -8,7 +8,7 @@ description: "Caching for pravel (Rust), the counterpart of @nestjs/cache-manage
 ## Install
 
 ```toml
-pravel-cache = { git = "https://github.com/praveldev/cache" }
+pravel-cache = "0.1.0"
 ```
 
 Or `pravel add pravel-cache` (with Redis: `pravel add pravel-cache -F redis`). Testing also needs `pravel-testing`.
