@@ -11,7 +11,7 @@
 `pravel-cache` is the counterpart of `@nestjs/cache-manager`: a `Cache` for values and a `CacheInterceptor` for the answers of `GET` routes. Every Rust block on this page is a doctest.
 
 ```toml
-pravel-cache = "0.2.0"
+pravel-cache = "0.3.0"
 ```
 
 Three things differ from NestJS in ways that matter for security:
